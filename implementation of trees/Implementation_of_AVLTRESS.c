@@ -113,12 +113,18 @@ void inOrder(struct Node* root) {
 int main() {
     struct Node* root = NULL;
 
-    root = insert(root, 45);
-    root = insert(root, 40);
-    root = insert(root, 30);
-    root = insert(root, 25);
-    root = insert(root, 20);
-    root = insert(root, 15);
+    root = insert(root, 10);
+    root = insert(root, 9);
+    root = insert(root, 8);
+    root = insert(root, 4);
+    root = insert(root, 5);
+    root = insert(root, 7);
+    root = insert(root, 32);
+    root = insert(root, 16);
+    root = insert(root, 11);
+    root = insert(root, 1);
+    root = insert(root, 2);
+   
 
     printf("Inorder traversal of AVL tree: ");
     inOrder(root);
